@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "235423042031",
+    "project_id": "uprakpemmob-21052",
+    "storage_bucket": "uprakpemmob-21052.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:235423042031:android:0bdf0585f050bb66cace1a",
+        "android_client_info": {
+          "package_name": "com.example.uprak_pemrograman_mobile"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBg106kaZMicv-HoRPwUh0vL2StOk4KR8I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
